@@ -596,6 +596,7 @@ dependencies = [
  "rustversion",
  "serde",
  "serde_json",
+ "typed_floats_literals",
  "typed_floats_macros",
 ]
 

@@ -16,7 +16,7 @@ rust-version.workspace = true
 bench = false
 
 [features]
-default = ["std", "compiler_hints", "f32", "f64"]
+default = ["std", "compiler_hints", "f32", "f64", "literals"]
 # follows each debug_assert! with core::hint::unreachable_unchecked
 compiler_hints = []
 # Add the `serde` dependency to enable serialization and deserialization of the types.
@@ -25,6 +25,8 @@ serde = ["dep:serde"]
 std = ["typed_floats_macros/std"]
 # Add the `num-traits` dependency to have access to most math functions in `no_std` environments.
 libm = ["dep:num-traits", "typed_floats_macros/libm"]
+# Enable the compile-time checked `tf!` literal macro.
+literals = ["dep:typed_floats_literals"]
 # Will `panic!` in release mode instead of risking undefined behavior.
 # This will override the `compiler_hints` feature, and adds a little overhead to `new_unchecked`.
 # This feature can be enabled by any parent crate to ensure no undefined behavior.
@@ -36,6 +38,11 @@ f64 = ["typed_floats_macros/f64"]
 
 [dependencies]
 rustversion.workspace = true
+
+[dependencies.typed_floats_literals]
+version = "=2.0.0-dev"
+path = "../typed_floats_literals"
+optional = true
 
 [dependencies.typed_floats_macros]
 version = "=2.0.0-dev"

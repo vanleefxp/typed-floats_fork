@@ -132,6 +132,9 @@ mod serde;
 pub use traits::*;
 pub use types::*;
 
+#[cfg(feature = "literals")]
+pub use typed_floats_literals::tf;
+
 typed_floats_macros::generate_docs!(
     pub mod conversions_rules {}
 );

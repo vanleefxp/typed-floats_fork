@@ -1,5 +1,5 @@
 [workspace]
-members = ["xtask", "typed_floats", "typed_floats_macros", "benchmarks"]
+members = ["xtask", "typed_floats", "typed_floats_macros", "typed_floats_literals", "benchmarks"]
 resolver = "2"
 
 [workspace.package]

@@ -13,3 +13,6 @@ categories = ["mathematics", "data-structures"]
 
 [workspace.dependencies]
 rustversion = "1.0.22"
+
+[patch.crates-io]
+num-traits = { path = "../num_traits" }

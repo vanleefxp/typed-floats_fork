@@ -15,4 +15,4 @@ categories = ["mathematics", "data-structures"]
 rustversion = "1.0.22"
 
 [patch.crates-io]
-num-traits = { path = "../num_traits" }
+num-traits = { git = "https://github.com/vanleefxp/num-traits_fork.git", rev = "2fb6f2ffeb0ad2062d2c1b31b302941a54d05f63" }
